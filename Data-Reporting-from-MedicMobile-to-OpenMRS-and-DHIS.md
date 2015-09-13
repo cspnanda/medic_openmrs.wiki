@@ -14,6 +14,27 @@ To setup the above components, use untar the puppet modules into /etc/puppet/mod
 In the /etc/puppet/manifests/site.pp of the puppet master create node definition as
 
     node 'ohie' {
-    include ohie,openhim-mediator-xds,mysql,openmrs,tomcat
-    Class['tomcat']->Class['mysql']->Class['openmrs']
+        include ohie,openhim-mediator-xds,mysql,openmrs,tomcat
+        Class['tomcat']->Class['mysql']->Class['openmrs']
     }
+
+Now from the client node run 
+
+    # hostname 'ohie.localdomain'
+    # puppet agent -t
+
+## DHIS Setup - Fully automated
+
+In the /etc/puppet/manifests/site.pp of the puppet master create node definition as
+
+    node 'dhis.localdomain' {
+        include tomcat,mysql,dhis2
+        Class['tomcat']->Class['mysql']->Class['dhis2']
+    }
+
+Now from the client node run 
+
+    # hostname 'dhis.localdomain'
+    # puppet agent -t
+
+At the end of this, you should have a OpenMRS instance and DHIS instance fully up and running.
