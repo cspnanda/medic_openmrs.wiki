@@ -1,7 +1,7 @@
 __TOC__
 
-# Setup
-## OHIE Setup - Fully automated
+## OHIE Setup
+
 This involves setting up ohie,openhim-mediator-xds,openmrs. The setup involves following software components along with the ohie,openers code.
 * mongodb
 * http
