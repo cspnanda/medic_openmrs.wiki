@@ -70,5 +70,5 @@ You can either copy them to $TOMCAT_HOME/.OpenMRS/modules or install them using 
 * Select “Manage Modules” (below the Modules).
 * Browse to modules directory and point to dhisreport module. Click upload and once loaded, the “DHIS2 Reporting Module” will be found in the Manage Modules table.
 
-      
+![](https://raw.githubusercontent.com/cspnanda/medic_openmrs/master/wikiimages/Picture1.png)      
 
