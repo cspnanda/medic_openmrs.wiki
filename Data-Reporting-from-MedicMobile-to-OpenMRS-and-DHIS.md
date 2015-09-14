@@ -73,3 +73,12 @@ You can either copy them to $TOMCAT_HOME/.OpenMRS/modules or install them using 
 ![](https://raw.githubusercontent.com/cspnanda/medic_openmrs/master/wikiimages/Picture1.png)      
 ![](https://raw.githubusercontent.com/cspnanda/medic_openmrs/master/wikiimages/Picture2.png)      
 
+Open the OpenMRS’ “Administration” (tab)
+Click the “DHIS Reporting Home” under the listed “DHIS2 Reporting Module” or click DHIS2 on navigation bar. You can see the list of available reports in the table along with option to edit and “Post/Preview” them.
+
+If you click on manage module there would be four options available:
+
+* Import/Export report definitions’ “link” - to upload the xml file to create the report definition.      
+* Configure DHIS2 connection’s “link” - to set the URL and username/password to access the DHIS2 server.
+* Reports’ “link” - to show the available reports;
+* Synchronize Reports “link” : Too synchronize existing as well as add new reports to the HIS
