@@ -41,7 +41,7 @@ Now from the client node run
 
 At the end of this, you should have a OpenMRS instance and DHIS instance fully up and running.
 
-== Creating Hierarchy ==
+=== Creating Hierarchy ===
 
 We need to create following elements.
 
@@ -55,7 +55,7 @@ The above steps are automated. Unzip the script directory and invoke
 
     ./dataImport.sh DHIS_IP PORT USERNAME PASSWORD
 
-== Install DHIS2 Reporting Module ==
+=== Install DHIS2 Reporting Module ===
 
 * This has dependancy on following modules.
 1. sdmxhdintegration-0.6.3b1.omod
@@ -87,19 +87,15 @@ If you click on manage module there would be four options available:
 * Go to the DHIS2 Reporting Module.  [DHIS2 Reporting Module>Manage module] 
 *  Click the “Import/Export report definitions’ “link”.  
 * Upload the XML file:
-* * Click “Browse” [button].
+** Click “Browse” [button].
 ** Select the xml file to be uploaded.
 ** Click “Upload” [button]. 
        
+=== Configuring the DHIS2 Connection ===
 
-== Configuring the DHIS2 Connection ==
-
-1.    Go to the DHIS2 Reporting Module.  [DHIS2 Reporting Module>Manage module] 
-2.    Click the “Configure DHIS2 connection”’ “link”.          
-
-
-3.    Set the connection to the DHIS2 server:
-a)	Enter the needed URL, your username and password .
-b)	Click “Save” [button] for each.
-c)	Do NOT modify the “dhisreport.mandatory” field.
-
+* Go to the DHIS2 Reporting Module.  [DHIS2 Reporting Module>Manage module] 
+* Click the “Configure DHIS2 connection”’ “link”.          
+* Set the connection to the DHIS2 server:
+Enter the needed URL, your username and password .
+** Click “Save” [button] for each.
+**Do NOT modify the “dhisreport.mandatory” field.
