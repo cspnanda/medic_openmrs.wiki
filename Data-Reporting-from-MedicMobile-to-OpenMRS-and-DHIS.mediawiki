@@ -2,7 +2,7 @@ __TOC__
 
 == OHIE Setup ==
 
-This involves setting up ohie,openhim-mediator-xds,openmrs. The setup involves following software components along with the ohie,openers code.
+Automated. This involves setting up ohie,openhim-mediator-xds,openmrs. The setup involves following software components along with the ohie,openers code.
 * mongodb
 * http
 * nodejs,grunt and bower
@@ -25,7 +25,7 @@ Now from the client node run
     # hostname 'ohie.localdomain'
     # puppet agent -t
 
-## DHIS Setup - Fully automated
+== DHIS Setup ==
 
 In the /etc/puppet/manifests/site.pp of the puppet master create node definition as
 
@@ -41,7 +41,7 @@ Now from the client node run
 
 At the end of this, you should have a OpenMRS instance and DHIS instance fully up and running.
 
-## Creating Hierarchy
+== Creating Hierarchy ==
 
 We need to create following elements.
 
@@ -55,7 +55,7 @@ The above steps are automated. Unzip the script directory and invoke
 
     ./dataImport.sh DHIS_IP PORT USERNAME PASSWORD
 
-## Install DHIS2 Reporting Module
+== Install DHIS2 Reporting Module ==
 
 * This has dependancy on following modules.
 1. sdmxhdintegration-0.6.3b1.omod
@@ -66,7 +66,6 @@ The above steps are automated. Unzip the script directory and invoke
 6. reporting-0.9.4.omod
 
 You can either copy them to $TOMCAT_HOME/.OpenMRS/modules or install them using web interface. All the above modules are located in the /etc/puppet/modules/openmrsmodules directory.
-
 
 * Open the OpenMRS’  Administration [tab].
 * Select “Manage Modules” (below the Modules).
@@ -85,7 +84,6 @@ If you click on manage module there would be four options available:
 * Reports’ “link” - to show the available reports;
 * Synchronize Reports “link” : To synchronize existing as well as add new reports to the DHIS
 
-
 * Go to the DHIS2 Reporting Module.  [DHIS2 Reporting Module>Manage module] 
 *  Click the “Import/Export report definitions’ “link”.  
 * Upload the XML file:
@@ -94,8 +92,7 @@ If you click on manage module there would be four options available:
 ** Click “Upload” [button]. 
        
 
-
-B.  Configuring the DHIS2 Connection
+== Configuring the DHIS2 Connection ==
 
 1.    Go to the DHIS2 Reporting Module.  [DHIS2 Reporting Module>Manage module] 
 2.    Click the “Configure DHIS2 connection”’ “link”.          
