@@ -99,3 +99,23 @@ If you click on manage module there would be four options available:
 Enter the needed URL, your username and password .
 ** Click “Save” [button] for each.
 **Do NOT modify the “dhisreport.mandatory” field.
+![](https://raw.githubusercontent.com/cspnanda/medic_openmrs/master/wikiimages/Picture3.png)
+
+== Connecting OpenMRS and DHIS ==
+* OpenMRS location corresponds to DHIS Organisation unit.
+* Navigate to the DHIS2.       
+* Go to “Maintenance” (top menu).  
+* Select “Organisation Units” (dropdown).
+* Click to “Organisation Unit” (central area).  
+* Copy the value of the “Code” in the “Edit Organisation Unit” section [central area]. 
+* Open your OpenMRS database
+
+    `mysql -u root -p     `       
+    `SHOW DATABASES;`
+    `USE openmrs; `
+    `UPDATE location SET name = 12345678 WHERE location_id = 1 or whatever name and location_id you wish to update   `
+     `you should also insert other location for each organizational units.`
+
+
+
+
