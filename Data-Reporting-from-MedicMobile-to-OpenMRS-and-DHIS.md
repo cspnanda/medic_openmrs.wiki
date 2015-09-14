@@ -81,4 +81,26 @@ If you click on manage module there would be four options available:
 * Import/Export report definitions’ “link” - to upload the xml file to create the report definition.      
 * Configure DHIS2 connection’s “link” - to set the URL and username/password to access the DHIS2 server.
 * Reports’ “link” - to show the available reports;
-* Synchronize Reports “link” : Too synchronize existing as well as add new reports to the HIS
+* Synchronize Reports “link” : To synchronize existing as well as add new reports to the DHIS
+
+
+* Go to the DHIS2 Reporting Module.  [DHIS2 Reporting Module>Manage module] 
+*  Click the “Import/Export report definitions’ “link”.  
+* Upload the XML file:
+* * Click “Browse” [button].
+** Select the xml file to be uploaded.
+** Click “Upload” [button]. 
+       
+
+
+B.  Configuring the DHIS2 Connection
+
+1.    Go to the DHIS2 Reporting Module.  [DHIS2 Reporting Module>Manage module] 
+2.    Click the “Configure DHIS2 connection”’ “link”.          
+
+
+3.    Set the connection to the DHIS2 server:
+a)	Enter the needed URL, your username and password .
+b)	Click “Save” [button] for each.
+c)	Do NOT modify the “dhisreport.mandatory” field.
+
