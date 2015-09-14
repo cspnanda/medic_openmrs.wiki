@@ -110,11 +110,11 @@ Enter the needed URL, your username and password .
 * Copy the value of the “Code” in the “Edit Organisation Unit” section [central area]. 
 * Open your OpenMRS database
 
-    `mysql -u root -p     `       
-    `SHOW DATABASES;`
-    `USE openmrs; `
-    `UPDATE location SET name = 12345678 WHERE location_id = 1 or whatever name and location_id you wish to update   `
-     `you should also insert other location for each organizational units.`
+    `mysql -u root -p   
+    SHOW DATABASES;`
+    USE openmrs; `
+    UPDATE location SET name = 12345678 WHERE location_id = 1 or whatever name and location_id you wish to update   `
+     # you should also insert other location for each organizational units.`
 
 
 
