@@ -38,3 +38,37 @@ Now from the client node run
     # puppet agent -t
 
 At the end of this, you should have a OpenMRS instance and DHIS instance fully up and running.
+
+## Creating Hierarchy
+
+We need to create following elements.
+
+* Data Elements
+* Top Level Org
+* All necessary Org Units
+* Data Sets
+* Assign Data Set to Orgs
+
+The above steps are automated. Unzip the script directory and invoke
+
+    ./dataImport.sh DHIS_IP PORT USERNAME PASSWORD
+
+## Install DHIS2 Reporting Module
+
+* This has dependancy on following modules.
+** sdmxhdintegration-0.6.3b1.omod
+** serialization.xstream-0.2.7.omod
+** calculation-1.1.omod
+** htmlwidgets-1.6.7.omod
+** dhisreport-1.1.omod
+** reporting-0.9.4.omod
+
+You can either copy them to $TOMCAT_HOME/.OpenMRS/modules or install them using web interface. All the above modules are located in the /etc/puppet/modules/openmrsmodules directory.
+
+
+* Open the OpenMRS’  Administration [tab].
+* Select “Manage Modules” (below the Modules).
+* Browse to modules directory and point to dhisreport module. Click upload and once loaded, the “DHIS2 Reporting Module” will be found in the Manage Modules table.
+
+      
+
