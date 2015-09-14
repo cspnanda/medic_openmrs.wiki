@@ -56,12 +56,12 @@ The above steps are automated. Unzip the script directory and invoke
 ## Install DHIS2 Reporting Module
 
 * This has dependancy on following modules.
-** sdmxhdintegration-0.6.3b1.omod
-** serialization.xstream-0.2.7.omod
-** calculation-1.1.omod
-** htmlwidgets-1.6.7.omod
-** dhisreport-1.1.omod
-** reporting-0.9.4.omod
+1. sdmxhdintegration-0.6.3b1.omod
+2. serialization.xstream-0.2.7.omod
+3. calculation-1.1.omod
+4. htmlwidgets-1.6.7.omod
+5. dhisreport-1.1.omod
+6. reporting-0.9.4.omod
 
 You can either copy them to $TOMCAT_HOME/.OpenMRS/modules or install them using web interface. All the above modules are located in the /etc/puppet/modules/openmrsmodules directory.
 
